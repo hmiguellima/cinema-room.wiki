@@ -18,4 +18,5 @@ The default mode where the user enters an immersive-vr webxr session, simulates 
 
 Additionally to the default VR mode, the user has access to a toggle button on the 2D hand tracked GUI that allows the transition between immersive-vr & immersive-ar mode for a mixed reality experience. In AR mode instead of being inside a virtual room, the user will see his real surroundings, and the system will detect some of the room's physical caracteristics like the room walls, where the user will then be able to attach a virtual screen.
 
+User interaction diagram:
 ![cinema-room-ar](https://user-images.githubusercontent.com/2284171/201546924-9180b8f1-17ea-44f0-a90c-6585046f2ed6.png)

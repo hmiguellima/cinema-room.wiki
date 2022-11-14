@@ -8,7 +8,7 @@ When the user decides to playback an asset, the regular web page modal UI should
 
 ## Content selection
 
-The app should have two modes of content selection, a built-in UI to select an asset from a list of publicly available demo assets and a different mode that listens to external play-out messages sent from a different window (e.g. parent window to child iframe).
+The app should have two modes of content selection, a built-in UI to select an asset from a list of publicly available demo assets, to used during development, and a different mode that listens to external play-out messages sent from a different window (e.g. parent window to child iframe).
 
 ## VR mode
 

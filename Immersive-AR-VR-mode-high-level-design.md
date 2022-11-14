@@ -1,4 +1,4 @@
-# Content selection page
+# Content selection web app (external)
 
 The content selection page should be a separate web app (not covered here), that includes the cinema-room as a hidden iframe, and communicates with it via "postMessage".
 
